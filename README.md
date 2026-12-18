@@ -23,7 +23,7 @@ Schema Simulator is a free, open-source, zero-build workbench for inspecting JSO
   - Service + OfferCatalog (provider, area served, offers)
   - Organization / ProfessionalService snapshot (logo, address, contact details, `knowsAbout`, `sameAs`)
   - ItemList and standalone Offer
-- **Social Media previews** — pixel-conscious mockups for Facebook, X (Twitter) and LinkedIn:
+- **Social Media previews** — polished card mockups for Facebook, X (Twitter) and LinkedIn:
   - Facebook: large Open Graph card with 1.91:1 image, domain, title and description
   - X: `summary_large_image` card or `summary` square card
   - LinkedIn: large Open Graph card with image, title, description and source domain
