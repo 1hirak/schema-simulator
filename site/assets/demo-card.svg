@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Schema Simulator</title>
+  <desc id="desc">Preview structured data for Google Search and social cards. An open-source tool for inspecting JSON-LD, validating schema.org markup and previewing rich results.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0d0920"/>
+      <stop offset="0.48" stop-color="#08070e"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+    <radialGradient id="glowPurple" cx="0.14" cy="0.05" r="0.72">
+      <stop offset="0" stop-color="#8b3aff" stop-opacity="0.48"/>
+      <stop offset="0.55" stop-color="#8b3aff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#8b3aff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0.92" cy="0.42" r="0.62">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity="0.34"/>
+      <stop offset="0.6" stop-color="#0ea5e9" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="markGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a15cff"/>
+      <stop offset="0.52" stop-color="#7a2ef0"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="headlineGrad" x1="72" y1="250" x2="610" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#e8dcff"/>
+      <stop offset="1" stop-color="#8fdcff"/>
+    </linearGradient>
+    <linearGradient id="thumbGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#24134a"/>
+      <stop offset="0.55" stop-color="#101a38"/>
+      <stop offset="1" stop-color="#0a2a47"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.11"/>
+    </pattern>
+    <pattern id="dotsLight" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity="0.14"/>
+    </pattern>
+    <filter id="cardShadow" x="-20%" y="-20%" width="145%" height="155%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glowPurple)"/>
+  <rect width="1200" height="630" fill="url(#glowBlue)"/>
+  <rect width="1200" height="630" fill="url(#dots)" opacity="0.7"/>
+  <rect x="0" y="0" width="1200" height="630" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+
+  <!-- Decorative connections behind the cards -->
+  <g opacity="0.75">
+    <circle cx="1088" cy="92" r="64" fill="#8b3aff" opacity="0.24" filter="url(#softGlow)"/>
+    <circle cx="1120" cy="570" r="84" fill="#0ea5e9" opacity="0.18" filter="url(#softGlow)"/>
+    <g stroke="#c49eff" stroke-opacity="0.38" stroke-width="1.6" fill="none">
+      <path d="M1100 62 1150 130 1118 208"/>
+      <path d="M642 130 604 200 660 252"/>
+      <path d="M1128 452 1168 512 1108 586"/>
+    </g>
+    <g fill="#c49eff">
+      <circle cx="1100" cy="62" r="5"/>
+      <circle cx="1150" cy="130" r="4"/>
+      <circle cx="1118" cy="208" r="6"/>
+      <circle cx="604" cy="200" r="4.5"/>
+      <circle cx="660" cy="252" r="5"/>
+    </g>
+    <g fill="#38bdf8">
+      <circle cx="1128" cy="452" r="4.5"/>
+      <circle cx="1168" cy="512" r="5.5"/>
+      <circle cx="1108" cy="586" r="4"/>
+    </g>
+  </g>
+
+  <!-- Brand -->
+  <g transform="translate(72 58)">
+    <rect width="52" height="52" rx="15" fill="url(#markGrad)"/>
+    <rect x="1" y="1" width="50" height="50" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.28"/>
+    <g fill="#ffffff">
+      <circle cx="16" cy="16" r="4.2"/>
+      <circle cx="36" cy="19" r="4.2"/>
+      <circle cx="26" cy="36" r="4.2"/>
+    </g>
+    <g stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" fill="none">
+      <path d="M19 18 23 32"/>
+      <path d="M33 21 29 32"/>
+      <path d="M19.5 17.5 32 19"/>
+    </g>
+  </g>
+  <text x="140" y="82" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff" letter-spacing="-0.4">Schema Simulator</text>
+  <text x="141" y="105" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#c49eff" letter-spacing="2.4">OPEN-SOURCE STRUCTURED DATA TOOL</text>
+
+  <!-- Headline -->
+  <text x="72" y="218" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="57" font-weight="800" fill="#ffffff" letter-spacing="-1.8">Preview structured</text>
+  <text x="72" y="284" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="57" font-weight="800" fill="url(#headlineGrad)" letter-spacing="-1.8">data for Google</text>
+  <text x="72" y="350" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="57" font-weight="800" fill="url(#headlineGrad)" letter-spacing="-1.8">and social cards.</text>
+
+  <text x="74" y="402" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19.5" fill="#a7b3c8">Inspect JSON-LD, validate schema.org markup and see</text>
+  <text x="74" y="430" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19.5" fill="#a7b3c8">rich results before you ship.</text>
+
+  <!-- Feature pills -->
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="600">
+    <rect x="74" y="470" width="164" height="38" rx="19" fill="#8b3aff" fill-opacity="0.16" stroke="#8b3aff" stroke-opacity="0.55"/>
+    <circle cx="96" cy="489" r="4.5" fill="#c49eff"/>
+    <text x="110" y="494" fill="#efe8ff">Google Search</text>
+
+    <rect x="250" y="470" width="220" height="38" rx="19" fill="#38bdf8" fill-opacity="0.1" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <circle cx="272" cy="489" r="4.5" fill="#38bdf8"/>
+    <text x="286" y="494" fill="#d9f3ff">Facebook · X · LinkedIn</text>
+
+    <rect x="482" y="470" width="124" height="38" rx="19" fill="#34d399" fill-opacity="0.1" stroke="#34d399" stroke-opacity="0.38"/>
+    <circle cx="504" cy="489" r="4.5" fill="#34d399"/>
+    <text x="518" y="494" fill="#d3f8e9">Validation</text>
+  </g>
+
+  <text x="74" y="564" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#c49eff" opacity="0.92">github.com/1hirak/schema-simulator</text>
+
+  <!-- Social card mockup (back) -->
+  <g transform="rotate(3.2 910 238)" filter="url(#cardShadow)">
+    <rect x="700" y="74" width="430" height="330" rx="20" fill="#ffffff"/>
+    <clipPath id="socialClip">
+      <rect x="700" y="74" width="430" height="330" rx="20"/>
+    </clipPath>
+    <g clip-path="url(#socialClip)">
+      <rect x="700" y="74" width="430" height="226" fill="url(#thumbGrad)"/>
+      <rect x="700" y="74" width="430" height="226" fill="url(#dotsLight)"/>
+      <circle cx="1030" cy="130" r="74" fill="#8b3aff" opacity="0.34" filter="url(#softGlow)"/>
+      <circle cx="760" cy="290" r="70" fill="#0ea5e9" opacity="0.28" filter="url(#softGlow)"/>
+      <g stroke="#d8c8ff" stroke-opacity="0.6" stroke-width="2" fill="none">
+        <path d="M862 122 942 158 906 232 1006 214"/>
+        <path d="M942 158 980 122"/>
+      </g>
+      <g fill="#ffffff">
+        <circle cx="862" cy="122" r="8"/>
+        <circle cx="942" cy="158" r="10" fill="#c49eff"/>
+        <circle cx="906" cy="232" r="8"/>
+        <circle cx="1006" cy="214" r="7" fill="#7dd3fc"/>
+        <circle cx="980" cy="122" r="6" fill="#7dd3fc"/>
+      </g>
+      <rect x="736" y="106" width="148" height="30" rx="15" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.22"/>
+      <text x="752" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#e9ddff">JSON-LD → Card</text>
+      <text x="736" y="278" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" letter-spacing="0.2">Technical SEO Services</text>
+      <line x1="700" y1="300" x2="1130" y2="300" stroke="#e2e8f0" stroke-width="1.2"/>
+      <text x="728" y="329" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#64748b" letter-spacing="1.2">NORTHSTAR.EXAMPLE</text>
+      <text x="728" y="357" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="750" fill="#0f172a">Technical SEO Services | Northstar Studio</text>
+      <text x="728" y="381" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#64748b">Audits, site architecture and structured data that help search</text>
+    </g>
+  </g>
+
+  <!-- Google SERP mockup (front) -->
+  <g transform="rotate(-1.4 870 460)" filter="url(#cardShadow)">
+    <rect x="630" y="332" width="480" height="238" rx="20" fill="#ffffff"/>
+    <circle cx="664" cy="368" r="15" fill="url(#markGrad)"/>
+    <circle cx="664" cy="368" r="5" fill="#ffffff"/>
+    <text x="688" y="364" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#202124">Northstar Studio</text>
+    <text x="688" y="382" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#4d5156">northstar.example › Services › Technical SEO</text>
+    <text x="702" y="375" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#9aa0a6">⋮</text>
+
+    <text x="656" y="414" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#1a0dab">Technical SEO Services | Northstar Studio</text>
+    <text x="656" y="440" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#4d5156">Technical SEO audits, site architecture and structured data fixes</text>
+    <text x="656" y="460" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#4d5156">that help search engines crawl, understand and rank your site.</text>
+
+    <rect x="656" y="480" width="142" height="26" rx="13" fill="#eef2ff"/>
+    <text x="670" y="497" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" fill="#3730a3">Breadcrumbs eligible</text>
+    <rect x="806" y="480" width="180" height="26" rx="13" fill="#e0f2fe"/>
+    <text x="820" y="497" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" fill="#075985">Service + OfferCatalog</text>
+
+    <rect x="656" y="520" width="116" height="26" rx="13" fill="#fff7ed"/>
+    <text x="670" y="537" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" fill="#9a3412">4 FAQ Q&amp;As</text>
+    <rect x="780" y="520" width="96" height="26" rx="13" fill="#ecfdf5"/>
+    <text x="794" y="537" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" fill="#047857">Valid JSON-LD</text>
+  </g>
+
+  <!-- Small floating validation tick -->
+  <g transform="translate(1042 552)" filter="url(#cardShadow)">
+    <rect width="104" height="44" rx="22" fill="#0f172a" stroke="#34d399" stroke-opacity="0.55"/>
+    <circle cx="24" cy="22" r="10" fill="#34d399" fill-opacity="0.2"/>
+    <path d="m19.5 22.2 3 3 5.5-6" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="42" y="27" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#d1fae5">0 errors</text>
+  </g>
+</svg>
